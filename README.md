@@ -20,4 +20,3 @@ Nors šiuo testo klausimai remiasi validuota metodologija jie nėra patikrinti 
 - Veikia be serverio, duomenys saugomi tik naršyklėje.
 
 ---
-
