@@ -1,22 +1,25 @@
-# Strateginio Mąstymo Testas
+# Strateginio mąstymo refleksija
 
-Interaktyvus testas paremtas STQ metodologija, skirtas įvertinti strateginio mąstymo gebėjimus pagal 3 dimensijas:
+Interaktyvus savirefleksijos įrankis, paremtas trimis strateginio mąstymo kryptimis:
 - **Sisteminis mąstymas**
-- **Perframinimas**
+- **Perspektyvos keitimas (reframing)**
 - **Refleksija**
 
-Testas pritaikytas mobiliesiems įrenginiams, turi tamsią ir šviesia temą.
+Įrankyje pateikiamos 15 situacijų, po 5 kiekvienai krypčiai. Jis skirtas pastebėti, kokius strateginio mąstymo veiksmus žmogus linkęs rinktis dažniau, o kuriuos naudoja rečiau.
 
-Nors šiuo testo klausimai remiasi validuota metodologija jie nėra patikrinti studijomis pritaikant lietuvių kalbą, siūlau žiūrėti į testą kaip pramogą ir savęs pažinimą ieškant kokioje srityje reikia įsigilinti.
+## Svarbu
 
-[🚀 Pradėti testą](https://olemoz1977.github.io/Strateginio_M-stymo_Testas/Public/)
+Šis įrankis **nėra oficialus STQ (Strategic Thinking Questionnaire) ir nėra psichometrinė diagnostika**. Jo struktūrą įkvėpė strateginio mąstymo literatūroje naudojamos sisteminio mąstymo, reframing ir refleksijos dimensijos, tačiau klausimai ir atsakymų balai yra savarankiška situacinė adaptacija.
 
----
+Rezultatus verta naudoti kaip atspirties tašką savirefleksijai, pokalbiui ir praktikai, o ne kaip objektyvų žmogaus strateginio mąstymo gebėjimų įvertinimą.
 
-## 🔍 Funkcijos
-- 15 klausimų, suskirstytų į 3 kompetencijų blokus
-- Rezultatų analizė pagal kiekvieną dimensiją 
-- PDF atsisiuntimas su rezultatais
-- Veikia be serverio, duomenys saugomi tik naršyklėje.
+[🚀 Pradėti refleksiją](https://olemoz1977.github.io/Strateginio_M-stymo_Testas/Public/)
 
 ---
+
+## Funkcijos
+- 15 situacijų, suskirstytų į 3 mąstymo kryptis
+- Atskirų krypčių profilis
+- Praktinės rekomendacijos
+- PDF / spausdinimas
+- Veikia be serverio, duomenys saugomi tik naršyklėje
